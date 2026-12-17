@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T01:12:59.869Z",
+  "at": "2026-12-17T07:54:19.901Z",
   "report": {
     "rekrute": {
       "scraped": 10,
@@ -20,5 +20,5 @@
       "error": "fetch failed"
     }
   },
-  "total": 1223
+  "total": 1224
 }
