@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-25T18:04:03.542Z",
+  "at": "2026-12-25T23:37:54.540Z",
   "report": {
     "rekrute": {
       "scraped": 10,
@@ -13,12 +13,12 @@
     },
     "alwadifa": {
       "scraped": 55,
-      "withCity": 16,
+      "withCity": 18,
       "added": 54
     },
     "anapec": {
       "error": "fetch failed"
     }
   },
-  "total": 1539
+  "total": 1541
 }
