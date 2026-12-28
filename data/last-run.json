@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-27T20:15:58.717Z",
+  "at": "2026-12-28T01:49:07.547Z",
   "report": {
     "rekrute": {
       "scraped": 10,
@@ -7,9 +7,9 @@
       "added": 10
     },
     "marocannonces": {
-      "scraped": 13,
-      "withCity": 12,
-      "added": 10
+      "scraped": 6,
+      "withCity": 2,
+      "added": 5
     },
     "alwadifa": {
       "scraped": 53,
@@ -20,5 +20,5 @@
       "error": "fetch failed"
     }
   },
-  "total": 1605
+  "total": 1610
 }
